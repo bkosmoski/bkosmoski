@@ -6,18 +6,18 @@ tabs.forEach(tab => tab.addEventListener('click', () => {
   panels.forEach(p => p.classList.toggle('active', p.id === tab.dataset.target));
 }));
 
-// ----- Fun facts (replace these with your own) -----
+// ----- Fun facts (edit the list to add more) -----
 const facts = [
-  'Fun fact #1: replace me with a real fact about you!',
-  'Fun fact #2: maybe your favorite tea or snack.',
-  'Fun fact #3: maybe a hobby or a favorite place at Penn State.'
+  'Fun Fact #1: My favorite drink is matcha',
+  'Fun Fact #2: I love reading books!',
+  'Fun Fact #3: I love cybersecurity',
+  'Fun Fact #4: I LOVE PENN STATE!!!',
+  'Stay tuned for more fun facts <3'
 ];
-let lastFact = -1;
+let factIndex = 0;
 document.getElementById('fact-btn').addEventListener('click', () => {
-  let i;
-  do { i = Math.floor(Math.random() * facts.length); } while (i === lastFact && facts.length > 1);
-  lastFact = i;
-  document.getElementById('fact-text').textContent = facts[i];
+  document.getElementById('fact-text').textContent = facts[factIndex];
+  factIndex = (factIndex + 1) % facts.length;
 });
 
 // ----- Block blast -----
