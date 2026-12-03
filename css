@@ -3,6 +3,8 @@
   --rose:#8a5f6b; --ink:#4d3a3d; --accent:#C9909D;
 }
 *{box-sizing:border-box}
+body,.cell,.piece{cursor:url('cursor.png') 5 1,auto}
+a,button,.tab,.btn{cursor:url('cursor.png') 5 1,pointer}
 body{margin:0;font-family:'Poppins',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
 .banner{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;padding:1.5rem 1rem;min-height:200px;background:url('plaid_banner.jpg') center/cover no-repeat var(--blush)}
 .character{height:150px;width:auto;image-rendering:pixelated;filter:drop-shadow(0 4px 0 rgba(77,58,61,.18))}
@@ -40,3 +42,16 @@ h2,h3{color:var(--rose);margin-top:0}
 .msg{min-height:1.5rem;font-weight:600;color:var(--rose)}
 footer{text-align:center;padding:1.5rem;font-size:.85rem;color:var(--rose)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.banner-text .contact{margin-top:.3rem;font-size:.85rem;font-weight:400}
+.banner-text .contact a{color:var(--rose);font-weight:600;word-break:break-all}
+.btn.alt{background:var(--taupe);color:var(--ink)}
+.btn.alt:hover{background:var(--sand)}
+.preview-link{display:block;max-width:420px;margin:0 auto 1rem;border:2px solid var(--taupe);border-radius:10px;overflow:hidden;box-shadow:0 4px 0 var(--sand)}
+.resume-img{display:block;width:100%;height:auto}
+.li-card{display:flex;align-items:center;gap:1rem;max-width:420px;margin:0 auto 1rem;padding:1rem;text-align:left;text-decoration:none;color:var(--ink);background:var(--cream);border:2px solid var(--taupe);border-radius:14px;box-shadow:0 4px 0 var(--sand);transition:transform .2s}
+.li-card:hover{transform:translateY(-2px)}
+.li-avatar{height:90px;width:auto;image-rendering:pixelated}
+.li-info{display:flex;flex-direction:column;gap:.1rem;font-size:.9rem}
+.li-info strong{color:var(--rose);font-size:1.05rem}
+.li-site{font-size:.8rem;opacity:.75}
