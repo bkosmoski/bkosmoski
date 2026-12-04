@@ -122,3 +122,13 @@ function drawPieces() {
 }
 document.getElementById('restart').addEventListener('click', newGame);
 newGame();
+
+// ----- Resume pop-up -----
+const modal = document.getElementById('resume-modal');
+function openResume(){ modal.hidden = false; document.body.style.overflow = 'hidden'; }
+function closeResume(){ modal.hidden = true; document.body.style.overflow = ''; }
+document.getElementById('resume-open').addEventListener('click', openResume);
+document.getElementById('resume-thumb').addEventListener('click', openResume);
+document.getElementById('resume-close').addEventListener('click', closeResume);
+modal.addEventListener('click', e => { if (e.target === modal) closeResume(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeResume(); });
